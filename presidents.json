@@ -1,0 +1,30 @@
+{
+    "year": 1980,
+    "presidents": [
+        {
+            "name": "Ronald Reagan",
+            "party": "Republican",
+            "states-carried": 44,
+            "electoral-vote": 489,
+            "popular-vote": 43899248,
+            "percentage": 50.7
+        },
+        {
+            "name": "Jimmy Carter",
+            "party": "Democrat",
+            "states-carried": 7,
+            "electoral-vote": 49,
+            "popular-vote": 35481436,
+            "percentage": 41.0
+        },
+        {
+            "name": "John B. Anderson",
+            "party": "Independent",
+            "states-carried": 0,
+            "electoral-vote": 0,
+            "popular-vote": 43899248,
+            "percentage": 6.6
+        }
+    ],
+    "": 8
+}
